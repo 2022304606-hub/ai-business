@@ -1,0 +1,7 @@
+[과제 제출 정보]
+- 과제명: 업무 종합 HTML 대시보드 구현 및 AI 모듈 연동
+- 제출자 학과: 한국외국어대학교 차이나데이터큐레이션전공
+- 성명: 남수호
+
+[GitHub Repository 주소]
+👉 https://github.com/2022304606-hub/ai-business/upload
